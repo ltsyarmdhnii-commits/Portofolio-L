@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portofolio Latisya Ramadhani</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#fff0f5;
+      color:#444;
+    }
+
+    header{
+      background:linear-gradient(135deg,#ffb6c1,#ffc0cb,#ffd6e7);
+      padding:20px 8%;
+      position:sticky;
+      top:0;
+      z-index:1000;
+      box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:bold;
+      color:white;
+    }
+
+    nav ul{
+      display:flex;
+      gap:20px;
+      list-style:none;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#ff1493;
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    .home{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      min-height:100vh;
+    }
+
+    .home-text{
+      flex:1;
+    }
+
+    .home-text h1{
+      font-size:50px;
+      color:#ff4f81;
+      margin-bottom:15px;
+    }
+
+    .home-text p{
+      font-size:20px;
+      line-height:1.7;
+      color:#555;
+    }
+
+    .home img{
+      width:320px;
+      border-radius:50%;
+      border:8px solid #ffb6c1;
+      box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    h2{
+      text-align:center;
+      color:#ff4f81;
+      margin-bottom:40px;
+      font-size:38px;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      border-radius:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .biodata p{
+      margin:15px 0;
+      font-size:18px;
+    }
+
+    .skill-box{
+      margin-bottom:25px;
+    }
+
+    .skill-box p{
+      margin-bottom:10px;
+      font-weight:bold;
+    }
+
+    .progress{
+      width:100%;
+      background:#ffd6e7;
+      border-radius:20px;
+      overflow:hidden;
+      height:25px;
+    }
+
+    .progress-bar{
+      height:100%;
+      text-align:center;
+      color:white;
+      line-height:25px;
+      background:linear-gradient(90deg,#ff69b4,#ff1493);
+    }
+
+    .portfolio-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .portfolio-item{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .portfolio-item:hover{
+      transform:translateY(-10px);
+    }
+
+    .portfolio-item img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .portfolio-item h3{
+      padding:15px;
+      color:#ff4f81;
+      text-align:center;
+    }
+
+    .contact{
+      text-align:center;
+    }
+
+    .contact p{
+      font-size:20px;
+      margin:20px 0;
+    }
+
+    footer{
+      background:#ffb6c1;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+      .home{
+        flex-direction:column-reverse;
+        text-align:center;
+      }
+
+      .home img{
+        margin-bottom:30px;
+        width:250px;
+      }
+
+      .home-text h1{
+        font-size:38px;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <div class="logo">Latisya</div>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#biodata">Biodata</a></li>
+        <li><a href="#skill">Skill</a></li>
+        <li><a href="#portfolio">Portofolio</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section class="home" id="home">
+
+    <div class="home-text">
+      <h1>Latisya Ramadhani</h1>
+
+      <p>
+        "Kegagalan bukanlah akhir, melainkan data untuk mencoba dengan lebih pintar."
+      </p>
+    </div>
+
+    <img src="Latisya ft.jpeg" alt="Foto Profil">
+
+  </section>
+
+  <!-- BIODATA -->
+  <section id="biodata">
+
+    <h2>Biodata</h2>
+
+    <div class="card biodata">
+      <p><b>Nama :</b> Latisya Ramadhani</p>
+      <p><b>Kelas :</b> X TKJ A</p>
+      <p><b>Jurusan :</b> Teknik Jaringan dan Komputer</p>
+      <p><b>Hobi :</b> Olahraga</p>
+      <p><b>Cita-cita :</b> Pengusaha</p>
+    </div>
+
+  </section>
+
+  <!-- SKILL -->
+  <section id="skill">
+
+    <h2>Skill</h2>
+
+    <div class="card">
+
+      <div class="skill-box">
+        <p>HTML</p>
+        <div class="progress">
+          <div class="progress-bar" style="width:90%">90%</div>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <p>Desain</p>
+        <div class="progress">
+          <div class="progress-bar" style="width:85%">85%</div>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <p>Editing</p>
+        <div class="progress">
+          <div class="progress-bar" style="width:80%">80%</div>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <p>Gaming</p>
+        <div class="progress">
+          <div class="progress-bar" style="width:88%">88%</div>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <p>Public Speaking</p>
+        <div class="progress">
+          <div class="progress-bar" style="width:75%">75%</div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+
+    <h2>Portofolio</h2>
+
+    <div class="portfolio-container">
+
+      <div class="portfolio-item">
+        <img src="hsl tgs.jpeg" alt="">
+        <h3>Hasil Tugas</h3>
+      </div>
+
+      <div class="portfolio-item">
+        <img src="ft kgiatan ltsy.jpeg" alt="">
+        <h3>Foto Kegiatan</h3>
+      </div>
+
+      <div class="portfolio-item">
+        <img src="prjct sklh.jpeg" alt="">
+        <h3>Project Sekolah</h3>
+      </div>
+
+      <div class="portfolio-item">
+        <img src="srtfkt ltsy.jpeg" alt="">
+        <h3>Sertifikat</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak">
+
+    <h2>Kontak</h2>
+
+    <div class="card contact">
+      <p>📧 Email : ltsyarmdhnii@gmail.com</p>
+      <p>📷 Instagram : @tsheeey0_</p>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Portofolio Latisya Ramadhani | Soft Pink Theme</p>
+  </footer>
+
+</body>
+</html>
